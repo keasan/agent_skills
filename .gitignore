@@ -1,0 +1,5 @@
+.memory.md
+*.muse-github-snapshot-sync.json
+__pycache__/
+*.pyc
+.write-lock
